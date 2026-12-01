@@ -1,0 +1,2885 @@
+[
+  {
+    "width": 1920,
+    "assets": [
+      {
+        "src": "assets/imgGroup.svg",
+        "loaded": true,
+        "width": 18.15625,
+        "height": 18.15625,
+        "fit": "fill",
+        "slot": ""
+      },
+      {
+        "src": "assets/imgGroup1.svg",
+        "loaded": true,
+        "width": 17.640625,
+        "height": 19.625,
+        "fit": "fill",
+        "slot": ""
+      },
+      {
+        "src": "assets/imgGroup2.svg",
+        "loaded": true,
+        "width": 19.640625,
+        "height": 20.625,
+        "fit": "fill",
+        "slot": ""
+      },
+      {
+        "src": "assets/imgNhSnPhmEssentialCottonTee.png",
+        "loaded": true,
+        "width": 500,
+        "height": 600,
+        "fit": "cover",
+        "slot": "photo"
+      },
+      {
+        "src": "assets/pd-imgEssentialCottonTeenhNgiMc.png",
+        "loaded": true,
+        "width": 500,
+        "height": 600,
+        "fit": "cover",
+        "slot": "photo"
+      },
+      {
+        "src": "assets/pd-imgEssentialCottonTeeChiTitCotton.png",
+        "loaded": true,
+        "width": 500,
+        "height": 300,
+        "fit": "cover",
+        "slot": "photo"
+      },
+      {
+        "src": "assets/pd-imgGroup3.svg",
+        "loaded": true,
+        "width": 12.421875,
+        "height": 12.140625,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgGroup3.svg",
+        "loaded": true,
+        "width": 12.421875,
+        "height": 12.140625,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgGroup3.svg",
+        "loaded": true,
+        "width": 12.421875,
+        "height": 12.140625,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgGroup3.svg",
+        "loaded": true,
+        "width": 12.421875,
+        "height": 12.140625,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgGroup3.svg",
+        "loaded": true,
+        "width": 12.421875,
+        "height": 12.140625,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgTrngNgaDangChn.svg",
+        "loaded": true,
+        "width": 42,
+        "height": 42,
+        "fit": "fill",
+        "slot": "pd-color"
+      },
+      {
+        "src": "assets/pd-imgDenThan.svg",
+        "loaded": true,
+        "width": 42,
+        "height": 42,
+        "fit": "fill",
+        "slot": "pd-color"
+      },
+      {
+        "src": "assets/pd-imgXanhSage.svg",
+        "loaded": true,
+        "width": 42,
+        "height": 42,
+        "fit": "fill",
+        "slot": "pd-color"
+      },
+      {
+        "src": "assets/pd-imgGroup4.svg",
+        "loaded": true,
+        "width": 10.875,
+        "height": 1.578125,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgGroup5.svg",
+        "loaded": true,
+        "width": 10.9375,
+        "height": 10.9375,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgGroup6.svg",
+        "loaded": true,
+        "width": 17.328125,
+        "height": 18.1875,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/imgGroup5.svg",
+        "loaded": true,
+        "width": 17.28125,
+        "height": 15.09375,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgGroup8.svg",
+        "loaded": true,
+        "width": 15.75,
+        "height": 12.203125,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgGroup9.svg",
+        "loaded": true,
+        "width": 14.328125,
+        "height": 16.265625,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgGroup10.svg",
+        "loaded": true,
+        "width": 11.515625,
+        "height": 11.515625,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgGroup10.svg",
+        "loaded": true,
+        "width": 11.515625,
+        "height": 11.515625,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/imgGroup7.svg",
+        "loaded": true,
+        "width": 28.40625,
+        "height": 28.40625,
+        "fit": "fill",
+        "slot": ""
+      },
+      {
+        "src": "assets/imgGroup8.svg",
+        "loaded": true,
+        "width": 28.390625,
+        "height": 28.390625,
+        "fit": "fill",
+        "slot": ""
+      },
+      {
+        "src": "assets/imgGroup9.svg",
+        "loaded": true,
+        "width": 28.390625,
+        "height": 32.515625,
+        "fit": "fill",
+        "slot": ""
+      },
+      {
+        "src": "assets/imgGroup10.svg",
+        "loaded": true,
+        "width": 31.375,
+        "height": 23.890625,
+        "fit": "fill",
+        "slot": ""
+      },
+      {
+        "src": "assets/pd-imgSao1.svg",
+        "loaded": true,
+        "width": 16,
+        "height": 16,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgSao1.svg",
+        "loaded": true,
+        "width": 16,
+        "height": 16,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgSao1.svg",
+        "loaded": true,
+        "width": 16,
+        "height": 16,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgSao1.svg",
+        "loaded": true,
+        "width": 16,
+        "height": 16,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgSao1.svg",
+        "loaded": true,
+        "width": 16,
+        "height": 16,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgSao1.svg",
+        "loaded": true,
+        "width": 16,
+        "height": 16,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgSao1.svg",
+        "loaded": true,
+        "width": 16,
+        "height": 16,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgSao1.svg",
+        "loaded": true,
+        "width": 16,
+        "height": 16,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgSao1.svg",
+        "loaded": true,
+        "width": 16,
+        "height": 16,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgSao1.svg",
+        "loaded": true,
+        "width": 16,
+        "height": 16,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgSao1.svg",
+        "loaded": true,
+        "width": 16,
+        "height": 16,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgSao1.svg",
+        "loaded": true,
+        "width": 16,
+        "height": 16,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgSao1.svg",
+        "loaded": true,
+        "width": 16,
+        "height": 16,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgSao1.svg",
+        "loaded": true,
+        "width": 16,
+        "height": 16,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgSao1.svg",
+        "loaded": true,
+        "width": 16,
+        "height": 16,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/imgNhSnPhmEverydayBoxyTee.png",
+        "loaded": true,
+        "width": 568,
+        "height": 646,
+        "fit": "cover",
+        "slot": "photo"
+      },
+      {
+        "src": "assets/imgGroup5.svg",
+        "loaded": true,
+        "width": 17.28125,
+        "height": 15.09375,
+        "fit": "fill",
+        "slot": ""
+      },
+      {
+        "src": "assets/imgMauAo1.svg",
+        "loaded": true,
+        "width": 56,
+        "height": 14,
+        "fit": "fill",
+        "slot": "swatches"
+      },
+      {
+        "src": "assets/imgNhSnPhmWashedOversizedTee.png",
+        "loaded": true,
+        "width": 568,
+        "height": 646,
+        "fit": "cover",
+        "slot": "photo"
+      },
+      {
+        "src": "assets/imgGroup5.svg",
+        "loaded": true,
+        "width": 17.28125,
+        "height": 15.09375,
+        "fit": "fill",
+        "slot": ""
+      },
+      {
+        "src": "assets/imgMauAo2.svg",
+        "loaded": true,
+        "width": 56,
+        "height": 14,
+        "fit": "fill",
+        "slot": "swatches"
+      },
+      {
+        "src": "assets/imgNhSnPhmOutsideClubGraphicTee.png",
+        "loaded": true,
+        "width": 568,
+        "height": 646,
+        "fit": "cover",
+        "slot": "photo"
+      },
+      {
+        "src": "assets/imgGroup5.svg",
+        "loaded": true,
+        "width": 17.28125,
+        "height": 15.09375,
+        "fit": "fill",
+        "slot": ""
+      },
+      {
+        "src": "assets/imgMauAo3.svg",
+        "loaded": true,
+        "width": 35,
+        "height": 14,
+        "fit": "fill",
+        "slot": "swatches"
+      },
+      {
+        "src": "assets/imgGroup12.svg",
+        "loaded": true,
+        "width": 17.375,
+        "height": 13.375,
+        "fit": "fill",
+        "slot": ""
+      }
+    ]
+  },
+  {
+    "width": 1440,
+    "assets": [
+      {
+        "src": "assets/imgGroup.svg",
+        "loaded": true,
+        "width": 18.15625,
+        "height": 18.15625,
+        "fit": "fill",
+        "slot": ""
+      },
+      {
+        "src": "assets/imgGroup1.svg",
+        "loaded": true,
+        "width": 17.640625,
+        "height": 19.625,
+        "fit": "fill",
+        "slot": ""
+      },
+      {
+        "src": "assets/imgGroup2.svg",
+        "loaded": true,
+        "width": 19.640625,
+        "height": 20.625,
+        "fit": "fill",
+        "slot": ""
+      },
+      {
+        "src": "assets/imgNhSnPhmEssentialCottonTee.png",
+        "loaded": true,
+        "width": 375.65625,
+        "height": 450.78125,
+        "fit": "cover",
+        "slot": "photo"
+      },
+      {
+        "src": "assets/pd-imgEssentialCottonTeenhNgiMc.png",
+        "loaded": true,
+        "width": 375.65625,
+        "height": 450.78125,
+        "fit": "cover",
+        "slot": "photo"
+      },
+      {
+        "src": "assets/pd-imgEssentialCottonTeeChiTitCotton.png",
+        "loaded": true,
+        "width": 375.65625,
+        "height": 225.390625,
+        "fit": "cover",
+        "slot": "photo"
+      },
+      {
+        "src": "assets/pd-imgGroup3.svg",
+        "loaded": true,
+        "width": 12.421875,
+        "height": 12.140625,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgGroup3.svg",
+        "loaded": true,
+        "width": 12.421875,
+        "height": 12.140625,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgGroup3.svg",
+        "loaded": true,
+        "width": 12.421875,
+        "height": 12.140625,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgGroup3.svg",
+        "loaded": true,
+        "width": 12.421875,
+        "height": 12.140625,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgGroup3.svg",
+        "loaded": true,
+        "width": 12.421875,
+        "height": 12.140625,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgTrngNgaDangChn.svg",
+        "loaded": true,
+        "width": 42,
+        "height": 42,
+        "fit": "fill",
+        "slot": "pd-color"
+      },
+      {
+        "src": "assets/pd-imgDenThan.svg",
+        "loaded": true,
+        "width": 42,
+        "height": 42,
+        "fit": "fill",
+        "slot": "pd-color"
+      },
+      {
+        "src": "assets/pd-imgXanhSage.svg",
+        "loaded": true,
+        "width": 42,
+        "height": 42,
+        "fit": "fill",
+        "slot": "pd-color"
+      },
+      {
+        "src": "assets/pd-imgGroup4.svg",
+        "loaded": true,
+        "width": 10.875,
+        "height": 1.578125,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgGroup5.svg",
+        "loaded": true,
+        "width": 10.9375,
+        "height": 10.9375,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgGroup6.svg",
+        "loaded": true,
+        "width": 17.328125,
+        "height": 18.1875,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/imgGroup5.svg",
+        "loaded": true,
+        "width": 17.28125,
+        "height": 15.09375,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgGroup8.svg",
+        "loaded": true,
+        "width": 15.75,
+        "height": 12.203125,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgGroup9.svg",
+        "loaded": true,
+        "width": 14.328125,
+        "height": 16.265625,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgGroup10.svg",
+        "loaded": true,
+        "width": 11.515625,
+        "height": 11.515625,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgGroup10.svg",
+        "loaded": true,
+        "width": 11.515625,
+        "height": 11.515625,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/imgGroup7.svg",
+        "loaded": true,
+        "width": 28.40625,
+        "height": 28.40625,
+        "fit": "fill",
+        "slot": ""
+      },
+      {
+        "src": "assets/imgGroup8.svg",
+        "loaded": true,
+        "width": 28.390625,
+        "height": 28.390625,
+        "fit": "fill",
+        "slot": ""
+      },
+      {
+        "src": "assets/imgGroup9.svg",
+        "loaded": true,
+        "width": 28.390625,
+        "height": 32.515625,
+        "fit": "fill",
+        "slot": ""
+      },
+      {
+        "src": "assets/imgGroup10.svg",
+        "loaded": true,
+        "width": 31.375,
+        "height": 23.890625,
+        "fit": "fill",
+        "slot": ""
+      },
+      {
+        "src": "assets/pd-imgSao1.svg",
+        "loaded": true,
+        "width": 16,
+        "height": 16,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgSao1.svg",
+        "loaded": true,
+        "width": 16,
+        "height": 16,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgSao1.svg",
+        "loaded": true,
+        "width": 16,
+        "height": 16,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgSao1.svg",
+        "loaded": true,
+        "width": 16,
+        "height": 16,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgSao1.svg",
+        "loaded": true,
+        "width": 16,
+        "height": 16,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgSao1.svg",
+        "loaded": true,
+        "width": 16,
+        "height": 16,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgSao1.svg",
+        "loaded": true,
+        "width": 16,
+        "height": 16,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgSao1.svg",
+        "loaded": true,
+        "width": 16,
+        "height": 16,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgSao1.svg",
+        "loaded": true,
+        "width": 16,
+        "height": 16,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgSao1.svg",
+        "loaded": true,
+        "width": 16,
+        "height": 16,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgSao1.svg",
+        "loaded": true,
+        "width": 16,
+        "height": 16,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgSao1.svg",
+        "loaded": true,
+        "width": 16,
+        "height": 16,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgSao1.svg",
+        "loaded": true,
+        "width": 16,
+        "height": 16,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgSao1.svg",
+        "loaded": true,
+        "width": 16,
+        "height": 16,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgSao1.svg",
+        "loaded": true,
+        "width": 16,
+        "height": 16,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/imgNhSnPhmEverydayBoxyTee.png",
+        "loaded": true,
+        "width": 421.328125,
+        "height": 479.171875,
+        "fit": "cover",
+        "slot": "photo"
+      },
+      {
+        "src": "assets/imgGroup5.svg",
+        "loaded": true,
+        "width": 17.28125,
+        "height": 15.09375,
+        "fit": "fill",
+        "slot": ""
+      },
+      {
+        "src": "assets/imgMauAo1.svg",
+        "loaded": true,
+        "width": 56,
+        "height": 14,
+        "fit": "fill",
+        "slot": "swatches"
+      },
+      {
+        "src": "assets/imgNhSnPhmWashedOversizedTee.png",
+        "loaded": true,
+        "width": 421.328125,
+        "height": 479.171875,
+        "fit": "cover",
+        "slot": "photo"
+      },
+      {
+        "src": "assets/imgGroup5.svg",
+        "loaded": true,
+        "width": 17.28125,
+        "height": 15.09375,
+        "fit": "fill",
+        "slot": ""
+      },
+      {
+        "src": "assets/imgMauAo2.svg",
+        "loaded": true,
+        "width": 56,
+        "height": 14,
+        "fit": "fill",
+        "slot": "swatches"
+      },
+      {
+        "src": "assets/imgNhSnPhmOutsideClubGraphicTee.png",
+        "loaded": true,
+        "width": 421.34375,
+        "height": 479.203125,
+        "fit": "cover",
+        "slot": "photo"
+      },
+      {
+        "src": "assets/imgGroup5.svg",
+        "loaded": true,
+        "width": 17.28125,
+        "height": 15.09375,
+        "fit": "fill",
+        "slot": ""
+      },
+      {
+        "src": "assets/imgMauAo3.svg",
+        "loaded": true,
+        "width": 35,
+        "height": 14,
+        "fit": "fill",
+        "slot": "swatches"
+      },
+      {
+        "src": "assets/imgGroup12.svg",
+        "loaded": true,
+        "width": 17.375,
+        "height": 13.375,
+        "fit": "fill",
+        "slot": ""
+      }
+    ]
+  },
+  {
+    "width": 1024,
+    "assets": [
+      {
+        "src": "assets/imgGroup.svg",
+        "loaded": true,
+        "width": 18.15625,
+        "height": 18.15625,
+        "fit": "fill",
+        "slot": ""
+      },
+      {
+        "src": "assets/imgGroup1.svg",
+        "loaded": true,
+        "width": 17.640625,
+        "height": 19.625,
+        "fit": "fill",
+        "slot": ""
+      },
+      {
+        "src": "assets/imgGroup2.svg",
+        "loaded": true,
+        "width": 19.640625,
+        "height": 20.625,
+        "fit": "fill",
+        "slot": ""
+      },
+      {
+        "src": "assets/imgNhSnPhmEssentialCottonTee.png",
+        "loaded": true,
+        "width": 218.671875,
+        "height": 262.40625,
+        "fit": "cover",
+        "slot": "photo"
+      },
+      {
+        "src": "assets/pd-imgEssentialCottonTeenhNgiMc.png",
+        "loaded": true,
+        "width": 218.671875,
+        "height": 262.40625,
+        "fit": "cover",
+        "slot": "photo"
+      },
+      {
+        "src": "assets/pd-imgEssentialCottonTeeChiTitCotton.png",
+        "loaded": true,
+        "width": 218.671875,
+        "height": 180,
+        "fit": "cover",
+        "slot": "photo"
+      },
+      {
+        "src": "assets/pd-imgGroup3.svg",
+        "loaded": true,
+        "width": 12.421875,
+        "height": 12.140625,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgGroup3.svg",
+        "loaded": true,
+        "width": 12.421875,
+        "height": 12.140625,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgGroup3.svg",
+        "loaded": true,
+        "width": 12.421875,
+        "height": 12.140625,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgGroup3.svg",
+        "loaded": true,
+        "width": 12.421875,
+        "height": 12.140625,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgGroup3.svg",
+        "loaded": true,
+        "width": 12.421875,
+        "height": 12.140625,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgTrngNgaDangChn.svg",
+        "loaded": true,
+        "width": 42,
+        "height": 42,
+        "fit": "fill",
+        "slot": "pd-color"
+      },
+      {
+        "src": "assets/pd-imgDenThan.svg",
+        "loaded": true,
+        "width": 42,
+        "height": 42,
+        "fit": "fill",
+        "slot": "pd-color"
+      },
+      {
+        "src": "assets/pd-imgXanhSage.svg",
+        "loaded": true,
+        "width": 42,
+        "height": 42,
+        "fit": "fill",
+        "slot": "pd-color"
+      },
+      {
+        "src": "assets/pd-imgGroup4.svg",
+        "loaded": true,
+        "width": 10.875,
+        "height": 1.578125,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgGroup5.svg",
+        "loaded": true,
+        "width": 10.9375,
+        "height": 10.9375,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgGroup6.svg",
+        "loaded": true,
+        "width": 17.328125,
+        "height": 18.1875,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/imgGroup5.svg",
+        "loaded": true,
+        "width": 17.28125,
+        "height": 15.09375,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgGroup8.svg",
+        "loaded": true,
+        "width": 15.75,
+        "height": 12.203125,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgGroup9.svg",
+        "loaded": true,
+        "width": 14.328125,
+        "height": 16.265625,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgGroup10.svg",
+        "loaded": true,
+        "width": 11.515625,
+        "height": 11.515625,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgGroup10.svg",
+        "loaded": true,
+        "width": 11.515625,
+        "height": 11.515625,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/imgGroup7.svg",
+        "loaded": true,
+        "width": 28.40625,
+        "height": 28.40625,
+        "fit": "fill",
+        "slot": ""
+      },
+      {
+        "src": "assets/imgGroup8.svg",
+        "loaded": true,
+        "width": 28.390625,
+        "height": 28.390625,
+        "fit": "fill",
+        "slot": ""
+      },
+      {
+        "src": "assets/imgGroup9.svg",
+        "loaded": true,
+        "width": 28.390625,
+        "height": 32.515625,
+        "fit": "fill",
+        "slot": ""
+      },
+      {
+        "src": "assets/imgGroup10.svg",
+        "loaded": true,
+        "width": 31.375,
+        "height": 23.890625,
+        "fit": "fill",
+        "slot": ""
+      },
+      {
+        "src": "assets/pd-imgSao1.svg",
+        "loaded": true,
+        "width": 16,
+        "height": 16,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgSao1.svg",
+        "loaded": true,
+        "width": 16,
+        "height": 16,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgSao1.svg",
+        "loaded": true,
+        "width": 16,
+        "height": 16,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgSao1.svg",
+        "loaded": true,
+        "width": 16,
+        "height": 16,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgSao1.svg",
+        "loaded": true,
+        "width": 16,
+        "height": 16,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgSao1.svg",
+        "loaded": true,
+        "width": 16,
+        "height": 16,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgSao1.svg",
+        "loaded": true,
+        "width": 16,
+        "height": 16,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgSao1.svg",
+        "loaded": true,
+        "width": 16,
+        "height": 16,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgSao1.svg",
+        "loaded": true,
+        "width": 16,
+        "height": 16,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgSao1.svg",
+        "loaded": true,
+        "width": 16,
+        "height": 16,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgSao1.svg",
+        "loaded": true,
+        "width": 16,
+        "height": 16,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgSao1.svg",
+        "loaded": true,
+        "width": 16,
+        "height": 16,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgSao1.svg",
+        "loaded": true,
+        "width": 16,
+        "height": 16,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgSao1.svg",
+        "loaded": true,
+        "width": 16,
+        "height": 16,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgSao1.svg",
+        "loaded": true,
+        "width": 16,
+        "height": 16,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/imgNhSnPhmEverydayBoxyTee.png",
+        "loaded": true,
+        "width": 294.21875,
+        "height": 334.609375,
+        "fit": "cover",
+        "slot": "photo"
+      },
+      {
+        "src": "assets/imgGroup5.svg",
+        "loaded": true,
+        "width": 17.28125,
+        "height": 15.09375,
+        "fit": "fill",
+        "slot": ""
+      },
+      {
+        "src": "assets/imgMauAo1.svg",
+        "loaded": true,
+        "width": 56,
+        "height": 14,
+        "fit": "fill",
+        "slot": "swatches"
+      },
+      {
+        "src": "assets/imgNhSnPhmWashedOversizedTee.png",
+        "loaded": true,
+        "width": 294.234375,
+        "height": 334.625,
+        "fit": "cover",
+        "slot": "photo"
+      },
+      {
+        "src": "assets/imgGroup5.svg",
+        "loaded": true,
+        "width": 17.28125,
+        "height": 15.09375,
+        "fit": "fill",
+        "slot": ""
+      },
+      {
+        "src": "assets/imgMauAo2.svg",
+        "loaded": true,
+        "width": 56,
+        "height": 14,
+        "fit": "fill",
+        "slot": "swatches"
+      },
+      {
+        "src": "assets/imgNhSnPhmOutsideClubGraphicTee.png",
+        "loaded": true,
+        "width": 294.21875,
+        "height": 334.609375,
+        "fit": "cover",
+        "slot": "photo"
+      },
+      {
+        "src": "assets/imgGroup5.svg",
+        "loaded": true,
+        "width": 17.28125,
+        "height": 15.09375,
+        "fit": "fill",
+        "slot": ""
+      },
+      {
+        "src": "assets/imgMauAo3.svg",
+        "loaded": true,
+        "width": 35,
+        "height": 14,
+        "fit": "fill",
+        "slot": "swatches"
+      },
+      {
+        "src": "assets/imgGroup12.svg",
+        "loaded": true,
+        "width": 17.375,
+        "height": 13.375,
+        "fit": "fill",
+        "slot": ""
+      }
+    ]
+  },
+  {
+    "width": 820,
+    "assets": [
+      {
+        "src": "assets/imgGroup.svg",
+        "loaded": true,
+        "width": 18.15625,
+        "height": 18.15625,
+        "fit": "fill",
+        "slot": ""
+      },
+      {
+        "src": "assets/imgGroup1.svg",
+        "loaded": true,
+        "width": 17.640625,
+        "height": 19.625,
+        "fit": "fill",
+        "slot": ""
+      },
+      {
+        "src": "assets/imgGroup2.svg",
+        "loaded": true,
+        "width": 19.640625,
+        "height": 20.625,
+        "fit": "fill",
+        "slot": ""
+      },
+      {
+        "src": "assets/imgNhSnPhmEssentialCottonTee.png",
+        "loaded": true,
+        "width": 171.921875,
+        "height": 206.296875,
+        "fit": "cover",
+        "slot": "photo"
+      },
+      {
+        "src": "assets/pd-imgEssentialCottonTeenhNgiMc.png",
+        "loaded": true,
+        "width": 171.921875,
+        "height": 206.296875,
+        "fit": "cover",
+        "slot": "photo"
+      },
+      {
+        "src": "assets/pd-imgEssentialCottonTeeChiTitCotton.png",
+        "loaded": true,
+        "width": 171.921875,
+        "height": 220.15625,
+        "fit": "cover",
+        "slot": "photo"
+      },
+      {
+        "src": "assets/pd-imgGroup3.svg",
+        "loaded": true,
+        "width": 12.421875,
+        "height": 12.140625,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgGroup3.svg",
+        "loaded": true,
+        "width": 12.421875,
+        "height": 12.140625,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgGroup3.svg",
+        "loaded": true,
+        "width": 12.421875,
+        "height": 12.140625,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgGroup3.svg",
+        "loaded": true,
+        "width": 12.421875,
+        "height": 12.140625,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgGroup3.svg",
+        "loaded": true,
+        "width": 12.421875,
+        "height": 12.140625,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgTrngNgaDangChn.svg",
+        "loaded": true,
+        "width": 42,
+        "height": 42,
+        "fit": "fill",
+        "slot": "pd-color"
+      },
+      {
+        "src": "assets/pd-imgDenThan.svg",
+        "loaded": true,
+        "width": 42,
+        "height": 42,
+        "fit": "fill",
+        "slot": "pd-color"
+      },
+      {
+        "src": "assets/pd-imgXanhSage.svg",
+        "loaded": true,
+        "width": 42,
+        "height": 42,
+        "fit": "fill",
+        "slot": "pd-color"
+      },
+      {
+        "src": "assets/pd-imgGroup4.svg",
+        "loaded": true,
+        "width": 10.875,
+        "height": 1.578125,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgGroup5.svg",
+        "loaded": true,
+        "width": 10.9375,
+        "height": 10.9375,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgGroup6.svg",
+        "loaded": true,
+        "width": 17.328125,
+        "height": 18.1875,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/imgGroup5.svg",
+        "loaded": true,
+        "width": 17.28125,
+        "height": 15.09375,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgGroup8.svg",
+        "loaded": true,
+        "width": 15.75,
+        "height": 12.203125,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgGroup9.svg",
+        "loaded": true,
+        "width": 14.328125,
+        "height": 16.265625,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgGroup10.svg",
+        "loaded": true,
+        "width": 11.515625,
+        "height": 11.515625,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgGroup10.svg",
+        "loaded": true,
+        "width": 11.515625,
+        "height": 11.515625,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/imgGroup7.svg",
+        "loaded": true,
+        "width": 28.40625,
+        "height": 28.40625,
+        "fit": "fill",
+        "slot": ""
+      },
+      {
+        "src": "assets/imgGroup8.svg",
+        "loaded": true,
+        "width": 28.390625,
+        "height": 28.390625,
+        "fit": "fill",
+        "slot": ""
+      },
+      {
+        "src": "assets/imgGroup9.svg",
+        "loaded": true,
+        "width": 28.390625,
+        "height": 32.515625,
+        "fit": "fill",
+        "slot": ""
+      },
+      {
+        "src": "assets/imgGroup10.svg",
+        "loaded": true,
+        "width": 31.375,
+        "height": 23.890625,
+        "fit": "fill",
+        "slot": ""
+      },
+      {
+        "src": "assets/pd-imgSao1.svg",
+        "loaded": true,
+        "width": 16,
+        "height": 16,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgSao1.svg",
+        "loaded": true,
+        "width": 16,
+        "height": 16,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgSao1.svg",
+        "loaded": true,
+        "width": 16,
+        "height": 16,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgSao1.svg",
+        "loaded": true,
+        "width": 16,
+        "height": 16,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgSao1.svg",
+        "loaded": true,
+        "width": 16,
+        "height": 16,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgSao1.svg",
+        "loaded": true,
+        "width": 16,
+        "height": 16,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgSao1.svg",
+        "loaded": true,
+        "width": 16,
+        "height": 16,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgSao1.svg",
+        "loaded": true,
+        "width": 16,
+        "height": 16,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgSao1.svg",
+        "loaded": true,
+        "width": 16,
+        "height": 16,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgSao1.svg",
+        "loaded": true,
+        "width": 16,
+        "height": 16,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgSao1.svg",
+        "loaded": true,
+        "width": 16,
+        "height": 16,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgSao1.svg",
+        "loaded": true,
+        "width": 16,
+        "height": 16,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgSao1.svg",
+        "loaded": true,
+        "width": 16,
+        "height": 16,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgSao1.svg",
+        "loaded": true,
+        "width": 16,
+        "height": 16,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgSao1.svg",
+        "loaded": true,
+        "width": 16,
+        "height": 16,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/imgNhSnPhmEverydayBoxyTee.png",
+        "loaded": true,
+        "width": 231.890625,
+        "height": 263.734375,
+        "fit": "cover",
+        "slot": "photo"
+      },
+      {
+        "src": "assets/imgGroup5.svg",
+        "loaded": true,
+        "width": 17.28125,
+        "height": 15.09375,
+        "fit": "fill",
+        "slot": ""
+      },
+      {
+        "src": "assets/imgMauAo1.svg",
+        "loaded": true,
+        "width": 56,
+        "height": 14,
+        "fit": "fill",
+        "slot": "swatches"
+      },
+      {
+        "src": "assets/imgNhSnPhmWashedOversizedTee.png",
+        "loaded": true,
+        "width": 231.890625,
+        "height": 263.734375,
+        "fit": "cover",
+        "slot": "photo"
+      },
+      {
+        "src": "assets/imgGroup5.svg",
+        "loaded": true,
+        "width": 17.28125,
+        "height": 15.09375,
+        "fit": "fill",
+        "slot": ""
+      },
+      {
+        "src": "assets/imgMauAo2.svg",
+        "loaded": true,
+        "width": 56,
+        "height": 14,
+        "fit": "fill",
+        "slot": "swatches"
+      },
+      {
+        "src": "assets/imgNhSnPhmOutsideClubGraphicTee.png",
+        "loaded": true,
+        "width": 231.890625,
+        "height": 263.734375,
+        "fit": "cover",
+        "slot": "photo"
+      },
+      {
+        "src": "assets/imgGroup5.svg",
+        "loaded": true,
+        "width": 17.28125,
+        "height": 15.09375,
+        "fit": "fill",
+        "slot": ""
+      },
+      {
+        "src": "assets/imgMauAo3.svg",
+        "loaded": true,
+        "width": 35,
+        "height": 14,
+        "fit": "fill",
+        "slot": "swatches"
+      },
+      {
+        "src": "assets/imgGroup12.svg",
+        "loaded": true,
+        "width": 17.375,
+        "height": 13.375,
+        "fit": "fill",
+        "slot": ""
+      }
+    ]
+  },
+  {
+    "width": 768,
+    "assets": [
+      {
+        "src": "assets/imgGroup.svg",
+        "loaded": true,
+        "width": 18.15625,
+        "height": 18.15625,
+        "fit": "fill",
+        "slot": ""
+      },
+      {
+        "src": "assets/imgGroup2.svg",
+        "loaded": true,
+        "width": 19.640625,
+        "height": 20.625,
+        "fit": "fill",
+        "slot": ""
+      },
+      {
+        "src": "assets/imgNhSnPhmEssentialCottonTee.png",
+        "loaded": true,
+        "width": 344,
+        "height": 412.796875,
+        "fit": "cover",
+        "slot": "photo"
+      },
+      {
+        "src": "assets/pd-imgEssentialCottonTeenhNgiMc.png",
+        "loaded": true,
+        "width": 344,
+        "height": 412.796875,
+        "fit": "cover",
+        "slot": "photo"
+      },
+      {
+        "src": "assets/pd-imgEssentialCottonTeeChiTitCotton.png",
+        "loaded": true,
+        "width": 344,
+        "height": 206.390625,
+        "fit": "cover",
+        "slot": "photo"
+      },
+      {
+        "src": "assets/pd-imgGroup3.svg",
+        "loaded": true,
+        "width": 12.421875,
+        "height": 12.140625,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgGroup3.svg",
+        "loaded": true,
+        "width": 12.421875,
+        "height": 12.140625,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgGroup3.svg",
+        "loaded": true,
+        "width": 12.421875,
+        "height": 12.140625,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgGroup3.svg",
+        "loaded": true,
+        "width": 12.421875,
+        "height": 12.140625,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgGroup3.svg",
+        "loaded": true,
+        "width": 12.421875,
+        "height": 12.140625,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgTrngNgaDangChn.svg",
+        "loaded": true,
+        "width": 42,
+        "height": 42,
+        "fit": "fill",
+        "slot": "pd-color"
+      },
+      {
+        "src": "assets/pd-imgDenThan.svg",
+        "loaded": true,
+        "width": 42,
+        "height": 42,
+        "fit": "fill",
+        "slot": "pd-color"
+      },
+      {
+        "src": "assets/pd-imgXanhSage.svg",
+        "loaded": true,
+        "width": 42,
+        "height": 42,
+        "fit": "fill",
+        "slot": "pd-color"
+      },
+      {
+        "src": "assets/pd-imgGroup4.svg",
+        "loaded": true,
+        "width": 10.875,
+        "height": 1.578125,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgGroup5.svg",
+        "loaded": true,
+        "width": 10.9375,
+        "height": 10.9375,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgGroup6.svg",
+        "loaded": true,
+        "width": 17.328125,
+        "height": 18.1875,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/imgGroup5.svg",
+        "loaded": true,
+        "width": 17.28125,
+        "height": 15.09375,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgGroup8.svg",
+        "loaded": true,
+        "width": 15.75,
+        "height": 12.203125,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgGroup9.svg",
+        "loaded": true,
+        "width": 14.328125,
+        "height": 16.265625,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgGroup10.svg",
+        "loaded": true,
+        "width": 11.515625,
+        "height": 11.515625,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgGroup10.svg",
+        "loaded": true,
+        "width": 11.515625,
+        "height": 11.515625,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/imgGroup7.svg",
+        "loaded": true,
+        "width": 28.40625,
+        "height": 28.40625,
+        "fit": "fill",
+        "slot": ""
+      },
+      {
+        "src": "assets/imgGroup8.svg",
+        "loaded": true,
+        "width": 28.390625,
+        "height": 28.390625,
+        "fit": "fill",
+        "slot": ""
+      },
+      {
+        "src": "assets/imgGroup9.svg",
+        "loaded": true,
+        "width": 28.390625,
+        "height": 32.515625,
+        "fit": "fill",
+        "slot": ""
+      },
+      {
+        "src": "assets/imgGroup10.svg",
+        "loaded": true,
+        "width": 31.375,
+        "height": 23.890625,
+        "fit": "fill",
+        "slot": ""
+      },
+      {
+        "src": "assets/pd-imgSao1.svg",
+        "loaded": true,
+        "width": 16,
+        "height": 16,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgSao1.svg",
+        "loaded": true,
+        "width": 16,
+        "height": 16,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgSao1.svg",
+        "loaded": true,
+        "width": 16,
+        "height": 16,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgSao1.svg",
+        "loaded": true,
+        "width": 16,
+        "height": 16,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgSao1.svg",
+        "loaded": true,
+        "width": 16,
+        "height": 16,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgSao1.svg",
+        "loaded": true,
+        "width": 16,
+        "height": 16,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgSao1.svg",
+        "loaded": true,
+        "width": 16,
+        "height": 16,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgSao1.svg",
+        "loaded": true,
+        "width": 16,
+        "height": 16,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgSao1.svg",
+        "loaded": true,
+        "width": 16,
+        "height": 16,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgSao1.svg",
+        "loaded": true,
+        "width": 16,
+        "height": 16,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgSao1.svg",
+        "loaded": true,
+        "width": 16,
+        "height": 16,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgSao1.svg",
+        "loaded": true,
+        "width": 16,
+        "height": 16,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgSao1.svg",
+        "loaded": true,
+        "width": 16,
+        "height": 16,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgSao1.svg",
+        "loaded": true,
+        "width": 16,
+        "height": 16,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgSao1.svg",
+        "loaded": true,
+        "width": 16,
+        "height": 16,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/imgNhSnPhmEverydayBoxyTee.png",
+        "loaded": true,
+        "width": 344,
+        "height": 391.234375,
+        "fit": "cover",
+        "slot": "photo"
+      },
+      {
+        "src": "assets/imgGroup5.svg",
+        "loaded": true,
+        "width": 17.28125,
+        "height": 15.09375,
+        "fit": "fill",
+        "slot": ""
+      },
+      {
+        "src": "assets/imgMauAo1.svg",
+        "loaded": true,
+        "width": 56,
+        "height": 14,
+        "fit": "fill",
+        "slot": "swatches"
+      },
+      {
+        "src": "assets/imgNhSnPhmWashedOversizedTee.png",
+        "loaded": true,
+        "width": 344,
+        "height": 391.234375,
+        "fit": "cover",
+        "slot": "photo"
+      },
+      {
+        "src": "assets/imgGroup5.svg",
+        "loaded": true,
+        "width": 17.28125,
+        "height": 15.09375,
+        "fit": "fill",
+        "slot": ""
+      },
+      {
+        "src": "assets/imgMauAo2.svg",
+        "loaded": true,
+        "width": 56,
+        "height": 14,
+        "fit": "fill",
+        "slot": "swatches"
+      },
+      {
+        "src": "assets/imgNhSnPhmOutsideClubGraphicTee.png",
+        "loaded": true,
+        "width": 344,
+        "height": 391.234375,
+        "fit": "cover",
+        "slot": "photo"
+      },
+      {
+        "src": "assets/imgGroup5.svg",
+        "loaded": true,
+        "width": 17.28125,
+        "height": 15.09375,
+        "fit": "fill",
+        "slot": ""
+      },
+      {
+        "src": "assets/imgMauAo3.svg",
+        "loaded": true,
+        "width": 35,
+        "height": 14,
+        "fit": "fill",
+        "slot": "swatches"
+      },
+      {
+        "src": "assets/imgGroup12.svg",
+        "loaded": true,
+        "width": 17.375,
+        "height": 13.375,
+        "fit": "fill",
+        "slot": ""
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "assets": [
+      {
+        "src": "assets/imgGroup.svg",
+        "loaded": true,
+        "width": 18.15625,
+        "height": 18.15625,
+        "fit": "fill",
+        "slot": ""
+      },
+      {
+        "src": "assets/imgGroup1.svg",
+        "loaded": true,
+        "width": 17.640625,
+        "height": 19.625,
+        "fit": "fill",
+        "slot": ""
+      },
+      {
+        "src": "assets/imgGroup2.svg",
+        "loaded": true,
+        "width": 19.640625,
+        "height": 20.625,
+        "fit": "fill",
+        "slot": ""
+      },
+      {
+        "src": "assets/pm-imgMenuIcon.svg",
+        "loaded": true,
+        "width": 24,
+        "height": 24,
+        "fit": "fill",
+        "slot": "pm-menu-icon"
+      },
+      {
+        "src": "assets/imgNhSnPhmEssentialCottonTee.png",
+        "loaded": true,
+        "width": 390,
+        "height": 444,
+        "fit": "cover",
+        "slot": "photo"
+      },
+      {
+        "src": "assets/imgNhSnPhmEssentialCottonTee.png",
+        "loaded": true,
+        "width": 70,
+        "height": 80,
+        "fit": "cover",
+        "slot": "photo"
+      },
+      {
+        "src": "assets/pd-imgEssentialCottonTeenhNgiMc.png",
+        "loaded": true,
+        "width": 70,
+        "height": 80,
+        "fit": "cover",
+        "slot": "photo"
+      },
+      {
+        "src": "assets/pd-imgEssentialCottonTeeChiTitCotton.png",
+        "loaded": true,
+        "width": 70,
+        "height": 80,
+        "fit": "cover",
+        "slot": "photo"
+      },
+      {
+        "src": "assets/pd-imgGroup3.svg",
+        "loaded": true,
+        "width": 12.421875,
+        "height": 12.140625,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgGroup3.svg",
+        "loaded": true,
+        "width": 12.421875,
+        "height": 12.140625,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgGroup3.svg",
+        "loaded": true,
+        "width": 12.421875,
+        "height": 12.140625,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgGroup3.svg",
+        "loaded": true,
+        "width": 12.421875,
+        "height": 12.140625,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgGroup3.svg",
+        "loaded": true,
+        "width": 12.421875,
+        "height": 12.140625,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pm-imgTrngNgaDangChn.svg",
+        "loaded": true,
+        "width": 44,
+        "height": 44,
+        "fit": "fill",
+        "slot": "pd-color"
+      },
+      {
+        "src": "assets/pm-imgDenThan.svg",
+        "loaded": true,
+        "width": 44,
+        "height": 44,
+        "fit": "fill",
+        "slot": "pd-color"
+      },
+      {
+        "src": "assets/pm-imgXanhSage.svg",
+        "loaded": true,
+        "width": 44,
+        "height": 44,
+        "fit": "fill",
+        "slot": "pd-color"
+      },
+      {
+        "src": "assets/pd-imgGroup4.svg",
+        "loaded": true,
+        "width": 10.875,
+        "height": 1.578125,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgGroup5.svg",
+        "loaded": true,
+        "width": 10.9375,
+        "height": 10.9375,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgGroup6.svg",
+        "loaded": true,
+        "width": 17.328125,
+        "height": 18.1875,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/imgGroup5.svg",
+        "loaded": true,
+        "width": 17.28125,
+        "height": 15.09375,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgGroup8.svg",
+        "loaded": true,
+        "width": 15.75,
+        "height": 12.203125,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgGroup9.svg",
+        "loaded": true,
+        "width": 14.328125,
+        "height": 16.265625,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgGroup10.svg",
+        "loaded": true,
+        "width": 11.515625,
+        "height": 11.515625,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgGroup10.svg",
+        "loaded": true,
+        "width": 11.515625,
+        "height": 11.515625,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pm-imgGroup11.svg",
+        "loaded": true,
+        "width": 22.09375,
+        "height": 22.09375,
+        "fit": "fill",
+        "slot": ""
+      },
+      {
+        "src": "assets/pm-imgGroup12.svg",
+        "loaded": true,
+        "width": 22.078125,
+        "height": 22.078125,
+        "fit": "fill",
+        "slot": ""
+      },
+      {
+        "src": "assets/pm-imgGroup13.svg",
+        "loaded": true,
+        "width": 22.078125,
+        "height": 25.28125,
+        "fit": "fill",
+        "slot": ""
+      },
+      {
+        "src": "assets/pm-imgGroup14.svg",
+        "loaded": true,
+        "width": 24.40625,
+        "height": 18.578125,
+        "fit": "fill",
+        "slot": ""
+      },
+      {
+        "src": "assets/pd-imgEssentialCottonTeeChiTitCotton.png",
+        "loaded": true,
+        "width": 350,
+        "height": 210,
+        "fit": "cover",
+        "slot": "photo"
+      },
+      {
+        "src": "assets/pd-imgSao1.svg",
+        "loaded": true,
+        "width": 16,
+        "height": 16,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgSao1.svg",
+        "loaded": true,
+        "width": 16,
+        "height": 16,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgSao1.svg",
+        "loaded": true,
+        "width": 16,
+        "height": 16,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgSao1.svg",
+        "loaded": true,
+        "width": 16,
+        "height": 16,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgSao1.svg",
+        "loaded": true,
+        "width": 16,
+        "height": 16,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgSao1.svg",
+        "loaded": true,
+        "width": 16,
+        "height": 16,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgSao1.svg",
+        "loaded": true,
+        "width": 16,
+        "height": 16,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgSao1.svg",
+        "loaded": true,
+        "width": 16,
+        "height": 16,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgSao1.svg",
+        "loaded": true,
+        "width": 16,
+        "height": 16,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgSao1.svg",
+        "loaded": true,
+        "width": 16,
+        "height": 16,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgSao1.svg",
+        "loaded": true,
+        "width": 16,
+        "height": 16,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgSao1.svg",
+        "loaded": true,
+        "width": 16,
+        "height": 16,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgSao1.svg",
+        "loaded": true,
+        "width": 16,
+        "height": 16,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgSao1.svg",
+        "loaded": true,
+        "width": 16,
+        "height": 16,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgSao1.svg",
+        "loaded": true,
+        "width": 16,
+        "height": 16,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/imgNhSnPhmEverydayBoxyTee.png",
+        "loaded": true,
+        "width": 112,
+        "height": 132,
+        "fit": "cover",
+        "slot": "photo"
+      },
+      {
+        "src": "assets/pm-imgMauAo.svg",
+        "loaded": true,
+        "width": 54,
+        "height": 14,
+        "fit": "fill",
+        "slot": "swatches"
+      },
+      {
+        "src": "assets/imgNhSnPhmWashedOversizedTee.png",
+        "loaded": true,
+        "width": 112,
+        "height": 132,
+        "fit": "cover",
+        "slot": "photo"
+      },
+      {
+        "src": "assets/pm-imgMauAo1.svg",
+        "loaded": true,
+        "width": 54,
+        "height": 14,
+        "fit": "fill",
+        "slot": "swatches"
+      },
+      {
+        "src": "assets/imgNhSnPhmOutsideClubGraphicTee.png",
+        "loaded": true,
+        "width": 112,
+        "height": 132,
+        "fit": "cover",
+        "slot": "photo"
+      },
+      {
+        "src": "assets/pm-imgMauAo2.svg",
+        "loaded": true,
+        "width": 34,
+        "height": 14,
+        "fit": "fill",
+        "slot": "swatches"
+      },
+      {
+        "src": "assets/imgGroup12.svg",
+        "loaded": true,
+        "width": 17.375,
+        "height": 13.375,
+        "fit": "fill",
+        "slot": ""
+      }
+    ]
+  },
+  {
+    "width": 320,
+    "assets": [
+      {
+        "src": "assets/imgGroup.svg",
+        "loaded": true,
+        "width": 18.15625,
+        "height": 18.15625,
+        "fit": "fill",
+        "slot": ""
+      },
+      {
+        "src": "assets/imgGroup1.svg",
+        "loaded": true,
+        "width": 17.640625,
+        "height": 19.625,
+        "fit": "fill",
+        "slot": ""
+      },
+      {
+        "src": "assets/imgGroup2.svg",
+        "loaded": true,
+        "width": 19.640625,
+        "height": 20.625,
+        "fit": "fill",
+        "slot": ""
+      },
+      {
+        "src": "assets/pm-imgMenuIcon.svg",
+        "loaded": true,
+        "width": 24,
+        "height": 24,
+        "fit": "fill",
+        "slot": "pm-menu-icon"
+      },
+      {
+        "src": "assets/imgNhSnPhmEssentialCottonTee.png",
+        "loaded": true,
+        "width": 320,
+        "height": 364.296875,
+        "fit": "cover",
+        "slot": "photo"
+      },
+      {
+        "src": "assets/imgNhSnPhmEssentialCottonTee.png",
+        "loaded": true,
+        "width": 60,
+        "height": 69,
+        "fit": "cover",
+        "slot": "photo"
+      },
+      {
+        "src": "assets/pd-imgEssentialCottonTeenhNgiMc.png",
+        "loaded": true,
+        "width": 60,
+        "height": 69,
+        "fit": "cover",
+        "slot": "photo"
+      },
+      {
+        "src": "assets/pd-imgEssentialCottonTeeChiTitCotton.png",
+        "loaded": true,
+        "width": 60,
+        "height": 69,
+        "fit": "cover",
+        "slot": "photo"
+      },
+      {
+        "src": "assets/pd-imgGroup3.svg",
+        "loaded": true,
+        "width": 12.421875,
+        "height": 12.140625,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgGroup3.svg",
+        "loaded": true,
+        "width": 12.421875,
+        "height": 12.140625,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgGroup3.svg",
+        "loaded": true,
+        "width": 12.421875,
+        "height": 12.140625,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgGroup3.svg",
+        "loaded": true,
+        "width": 12.421875,
+        "height": 12.140625,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgGroup3.svg",
+        "loaded": true,
+        "width": 12.421875,
+        "height": 12.140625,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pm-imgTrngNgaDangChn.svg",
+        "loaded": true,
+        "width": 44,
+        "height": 44,
+        "fit": "fill",
+        "slot": "pd-color"
+      },
+      {
+        "src": "assets/pm-imgDenThan.svg",
+        "loaded": true,
+        "width": 44,
+        "height": 44,
+        "fit": "fill",
+        "slot": "pd-color"
+      },
+      {
+        "src": "assets/pm-imgXanhSage.svg",
+        "loaded": true,
+        "width": 44,
+        "height": 44,
+        "fit": "fill",
+        "slot": "pd-color"
+      },
+      {
+        "src": "assets/pd-imgGroup4.svg",
+        "loaded": true,
+        "width": 10.875,
+        "height": 1.578125,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgGroup5.svg",
+        "loaded": true,
+        "width": 10.9375,
+        "height": 10.9375,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgGroup6.svg",
+        "loaded": true,
+        "width": 17.328125,
+        "height": 18.1875,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/imgGroup5.svg",
+        "loaded": true,
+        "width": 17.28125,
+        "height": 15.09375,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgGroup8.svg",
+        "loaded": true,
+        "width": 15.75,
+        "height": 12.203125,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgGroup9.svg",
+        "loaded": true,
+        "width": 14.328125,
+        "height": 16.265625,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgGroup10.svg",
+        "loaded": true,
+        "width": 11.515625,
+        "height": 11.515625,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgGroup10.svg",
+        "loaded": true,
+        "width": 11.515625,
+        "height": 11.515625,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pm-imgGroup11.svg",
+        "loaded": true,
+        "width": 22.09375,
+        "height": 22.09375,
+        "fit": "fill",
+        "slot": ""
+      },
+      {
+        "src": "assets/pm-imgGroup12.svg",
+        "loaded": true,
+        "width": 22.078125,
+        "height": 22.078125,
+        "fit": "fill",
+        "slot": ""
+      },
+      {
+        "src": "assets/pm-imgGroup13.svg",
+        "loaded": true,
+        "width": 22.078125,
+        "height": 25.28125,
+        "fit": "fill",
+        "slot": ""
+      },
+      {
+        "src": "assets/pm-imgGroup14.svg",
+        "loaded": true,
+        "width": 24.40625,
+        "height": 18.578125,
+        "fit": "fill",
+        "slot": ""
+      },
+      {
+        "src": "assets/pd-imgEssentialCottonTeeChiTitCotton.png",
+        "loaded": true,
+        "width": 280,
+        "height": 168,
+        "fit": "cover",
+        "slot": "photo"
+      },
+      {
+        "src": "assets/pd-imgSao1.svg",
+        "loaded": true,
+        "width": 16,
+        "height": 16,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgSao1.svg",
+        "loaded": true,
+        "width": 16,
+        "height": 16,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgSao1.svg",
+        "loaded": true,
+        "width": 16,
+        "height": 16,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgSao1.svg",
+        "loaded": true,
+        "width": 16,
+        "height": 16,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgSao1.svg",
+        "loaded": true,
+        "width": 16,
+        "height": 16,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgSao1.svg",
+        "loaded": true,
+        "width": 16,
+        "height": 16,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgSao1.svg",
+        "loaded": true,
+        "width": 16,
+        "height": 16,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgSao1.svg",
+        "loaded": true,
+        "width": 16,
+        "height": 16,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgSao1.svg",
+        "loaded": true,
+        "width": 16,
+        "height": 16,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgSao1.svg",
+        "loaded": true,
+        "width": 16,
+        "height": 16,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgSao1.svg",
+        "loaded": true,
+        "width": 16,
+        "height": 16,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgSao1.svg",
+        "loaded": true,
+        "width": 16,
+        "height": 16,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgSao1.svg",
+        "loaded": true,
+        "width": 16,
+        "height": 16,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgSao1.svg",
+        "loaded": true,
+        "width": 16,
+        "height": 16,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/pd-imgSao1.svg",
+        "loaded": true,
+        "width": 16,
+        "height": 16,
+        "fit": "fill",
+        "slot": "icon"
+      },
+      {
+        "src": "assets/imgNhSnPhmEverydayBoxyTee.png",
+        "loaded": true,
+        "width": 96,
+        "height": 113,
+        "fit": "cover",
+        "slot": "photo"
+      },
+      {
+        "src": "assets/pm-imgMauAo.svg",
+        "loaded": true,
+        "width": 54,
+        "height": 14,
+        "fit": "fill",
+        "slot": "swatches"
+      },
+      {
+        "src": "assets/imgNhSnPhmWashedOversizedTee.png",
+        "loaded": true,
+        "width": 96,
+        "height": 113,
+        "fit": "cover",
+        "slot": "photo"
+      },
+      {
+        "src": "assets/pm-imgMauAo1.svg",
+        "loaded": true,
+        "width": 54,
+        "height": 14,
+        "fit": "fill",
+        "slot": "swatches"
+      },
+      {
+        "src": "assets/imgNhSnPhmOutsideClubGraphicTee.png",
+        "loaded": true,
+        "width": 96,
+        "height": 113,
+        "fit": "cover",
+        "slot": "photo"
+      },
+      {
+        "src": "assets/pm-imgMauAo2.svg",
+        "loaded": true,
+        "width": 34,
+        "height": 14,
+        "fit": "fill",
+        "slot": "swatches"
+      },
+      {
+        "src": "assets/imgGroup12.svg",
+        "loaded": true,
+        "width": 17.375,
+        "height": 13.375,
+        "fit": "fill",
+        "slot": ""
+      }
+    ]
+  }
+]

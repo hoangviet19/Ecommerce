@@ -1,0 +1,424 @@
+{
+  "width": 390,
+  "scrollWidth": 390,
+  "height": 5643,
+  "overflow": [],
+  "frames": [
+    {
+      "selector": ".announcement",
+      "top": 0,
+      "width": 390,
+      "height": 33
+    },
+    {
+      "selector": ".header",
+      "top": 33,
+      "width": 390,
+      "height": 60
+    },
+    {
+      "selector": ".breadcrumb",
+      "top": 93,
+      "width": 390,
+      "height": 41
+    },
+    {
+      "selector": ".pd-product",
+      "top": 134,
+      "width": 390,
+      "height": 1417
+    },
+    {
+      "selector": ".pm-gallery",
+      "top": 134,
+      "width": 390,
+      "height": 536
+    },
+    {
+      "selector": ".pd-information",
+      "top": 670,
+      "width": 390,
+      "height": 849
+    },
+    {
+      "selector": ".benefits",
+      "top": 1551,
+      "width": 390,
+      "height": 282
+    },
+    {
+      "selector": ".pd-details",
+      "top": 1833,
+      "width": 390,
+      "height": 1404
+    },
+    {
+      "selector": ".pd-gallery-bottom",
+      "top": 1873,
+      "width": 350,
+      "height": 386
+    },
+    {
+      "selector": ".pd-cotton",
+      "top": 2083,
+      "width": 350,
+      "height": 176
+    },
+    {
+      "selector": ".pd-description",
+      "top": 2291,
+      "width": 350,
+      "height": 424
+    },
+    {
+      "selector": ".pd-size-guide",
+      "top": 2755,
+      "width": 350,
+      "height": 442
+    },
+    {
+      "selector": ".pd-reviews",
+      "top": 3237,
+      "width": 390,
+      "height": 693
+    },
+    {
+      "selector": ".pd-review-score",
+      "top": 3362,
+      "width": 350,
+      "height": 104
+    },
+    {
+      "selector": ".pd-review",
+      "top": 3490,
+      "width": 350,
+      "height": 188
+    },
+    {
+      "selector": ".pd-related",
+      "top": 3930,
+      "width": 390,
+      "height": 704
+    },
+    {
+      "selector": ".newsletter",
+      "top": 4634,
+      "width": 390,
+      "height": 275
+    },
+    {
+      "selector": ".footer",
+      "top": 4909,
+      "width": 390,
+      "height": 734
+    }
+  ],
+  "assets": [
+    {
+      "src": "assets/imgGroup.svg",
+      "loaded": true,
+      "width": 18.15625,
+      "height": 18.15625
+    },
+    {
+      "src": "assets/imgGroup1.svg",
+      "loaded": true,
+      "width": 17.640625,
+      "height": 19.625
+    },
+    {
+      "src": "assets/imgGroup2.svg",
+      "loaded": true,
+      "width": 19.640625,
+      "height": 20.625
+    },
+    {
+      "src": "assets/pm-imgMenuIcon.svg",
+      "loaded": true,
+      "width": 24,
+      "height": 24
+    },
+    {
+      "src": "assets/imgNhSnPhmEssentialCottonTee.png",
+      "loaded": true,
+      "width": 390,
+      "height": 444
+    },
+    {
+      "src": "assets/imgNhSnPhmEssentialCottonTee.png",
+      "loaded": true,
+      "width": 70,
+      "height": 80
+    },
+    {
+      "src": "assets/pd-imgEssentialCottonTeenhNgiMc.png",
+      "loaded": true,
+      "width": 70,
+      "height": 80
+    },
+    {
+      "src": "assets/pd-imgEssentialCottonTeeChiTitCotton.png",
+      "loaded": true,
+      "width": 70,
+      "height": 80
+    },
+    {
+      "src": "assets/pd-imgGroup3.svg",
+      "loaded": true,
+      "width": 12.421875,
+      "height": 12.140625
+    },
+    {
+      "src": "assets/pd-imgGroup3.svg",
+      "loaded": true,
+      "width": 12.421875,
+      "height": 12.140625
+    },
+    {
+      "src": "assets/pd-imgGroup3.svg",
+      "loaded": true,
+      "width": 12.421875,
+      "height": 12.140625
+    },
+    {
+      "src": "assets/pd-imgGroup3.svg",
+      "loaded": true,
+      "width": 12.421875,
+      "height": 12.140625
+    },
+    {
+      "src": "assets/pd-imgGroup3.svg",
+      "loaded": true,
+      "width": 12.421875,
+      "height": 12.140625
+    },
+    {
+      "src": "assets/pm-imgTrngNgaDangChn.svg",
+      "loaded": true,
+      "width": 44,
+      "height": 44
+    },
+    {
+      "src": "assets/pm-imgDenThan.svg",
+      "loaded": true,
+      "width": 44,
+      "height": 44
+    },
+    {
+      "src": "assets/pm-imgXanhSage.svg",
+      "loaded": true,
+      "width": 44,
+      "height": 44
+    },
+    {
+      "src": "assets/pd-imgGroup4.svg",
+      "loaded": true,
+      "width": 10.875,
+      "height": 1.578125
+    },
+    {
+      "src": "assets/pd-imgGroup5.svg",
+      "loaded": true,
+      "width": 10.9375,
+      "height": 10.9375
+    },
+    {
+      "src": "assets/pd-imgGroup6.svg",
+      "loaded": true,
+      "width": 17.328125,
+      "height": 18.1875
+    },
+    {
+      "src": "assets/imgGroup5.svg",
+      "loaded": true,
+      "width": 17.28125,
+      "height": 15.09375
+    },
+    {
+      "src": "assets/pd-imgGroup8.svg",
+      "loaded": true,
+      "width": 15.75,
+      "height": 12.203125
+    },
+    {
+      "src": "assets/pd-imgGroup9.svg",
+      "loaded": true,
+      "width": 14.328125,
+      "height": 16.265625
+    },
+    {
+      "src": "assets/pd-imgGroup10.svg",
+      "loaded": true,
+      "width": 11.515625,
+      "height": 11.515625
+    },
+    {
+      "src": "assets/pd-imgGroup10.svg",
+      "loaded": true,
+      "width": 11.515625,
+      "height": 11.515625
+    },
+    {
+      "src": "assets/pm-imgGroup11.svg",
+      "loaded": true,
+      "width": 22.09375,
+      "height": 22.09375
+    },
+    {
+      "src": "assets/pm-imgGroup12.svg",
+      "loaded": true,
+      "width": 22.078125,
+      "height": 22.078125
+    },
+    {
+      "src": "assets/pm-imgGroup13.svg",
+      "loaded": true,
+      "width": 22.078125,
+      "height": 25.28125
+    },
+    {
+      "src": "assets/pm-imgGroup14.svg",
+      "loaded": true,
+      "width": 24.40625,
+      "height": 18.578125
+    },
+    {
+      "src": "assets/pd-imgEssentialCottonTeeChiTitCotton.png",
+      "loaded": true,
+      "width": 350,
+      "height": 210
+    },
+    {
+      "src": "assets/pd-imgSao1.svg",
+      "loaded": true,
+      "width": 16,
+      "height": 16
+    },
+    {
+      "src": "assets/pd-imgSao1.svg",
+      "loaded": true,
+      "width": 16,
+      "height": 16
+    },
+    {
+      "src": "assets/pd-imgSao1.svg",
+      "loaded": true,
+      "width": 16,
+      "height": 16
+    },
+    {
+      "src": "assets/pd-imgSao1.svg",
+      "loaded": true,
+      "width": 16,
+      "height": 16
+    },
+    {
+      "src": "assets/pd-imgSao1.svg",
+      "loaded": true,
+      "width": 16,
+      "height": 16
+    },
+    {
+      "src": "assets/pd-imgSao1.svg",
+      "loaded": true,
+      "width": 16,
+      "height": 16
+    },
+    {
+      "src": "assets/pd-imgSao1.svg",
+      "loaded": true,
+      "width": 16,
+      "height": 16
+    },
+    {
+      "src": "assets/pd-imgSao1.svg",
+      "loaded": true,
+      "width": 16,
+      "height": 16
+    },
+    {
+      "src": "assets/pd-imgSao1.svg",
+      "loaded": true,
+      "width": 16,
+      "height": 16
+    },
+    {
+      "src": "assets/pd-imgSao1.svg",
+      "loaded": true,
+      "width": 16,
+      "height": 16
+    },
+    {
+      "src": "assets/pd-imgSao1.svg",
+      "loaded": true,
+      "width": 16,
+      "height": 16
+    },
+    {
+      "src": "assets/pd-imgSao1.svg",
+      "loaded": true,
+      "width": 16,
+      "height": 16
+    },
+    {
+      "src": "assets/pd-imgSao1.svg",
+      "loaded": true,
+      "width": 16,
+      "height": 16
+    },
+    {
+      "src": "assets/pd-imgSao1.svg",
+      "loaded": true,
+      "width": 16,
+      "height": 16
+    },
+    {
+      "src": "assets/pd-imgSao1.svg",
+      "loaded": true,
+      "width": 16,
+      "height": 16
+    },
+    {
+      "src": "assets/imgNhSnPhmEverydayBoxyTee.png",
+      "loaded": true,
+      "width": 112,
+      "height": 132
+    },
+    {
+      "src": "assets/pm-imgMauAo.svg",
+      "loaded": true,
+      "width": 54,
+      "height": 14
+    },
+    {
+      "src": "assets/imgNhSnPhmWashedOversizedTee.png",
+      "loaded": true,
+      "width": 112,
+      "height": 132
+    },
+    {
+      "src": "assets/pm-imgMauAo1.svg",
+      "loaded": true,
+      "width": 54,
+      "height": 14
+    },
+    {
+      "src": "assets/imgNhSnPhmOutsideClubGraphicTee.png",
+      "loaded": true,
+      "width": 112,
+      "height": 132
+    },
+    {
+      "src": "assets/pm-imgMauAo2.svg",
+      "loaded": true,
+      "width": 34,
+      "height": 14
+    },
+    {
+      "src": "assets/imgGroup12.svg",
+      "loaded": true,
+      "width": 17.375,
+      "height": 13.375
+    }
+  ]
+}
