@@ -1,0 +1,17 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+rm -rf dist
+mkdir -p dist
+cp index.html product-detail.html \
+  styles.css product-detail.css product-mobile.css \
+  script.js product-detail.js \
+  dist/
+cp -R assets dist/assets
+
+[[ -d dist ]] || {
+  echo "Expected build output at dist" >&2
+  exit 1
+}
+
+figma make deploy-preview --build-dir dist
